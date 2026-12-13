@@ -2,6 +2,7 @@
   "domain": "roomba_v4",
   "name": "Roomba v4 Cloud",
 
+  "categories": ["appliances_cleaning.cleaning"],
   "codeowners": ["@a-mavrides"],
   "config_flow": true,
   "dependencies": ["frontend", "http"],
