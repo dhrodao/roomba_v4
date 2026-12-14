@@ -3,13 +3,13 @@
   "name": "Roomba v4 Cloud",
 
   "categories": ["appliances_cleaning.cleaning"],
-  "codeowners": ["@a-mavrides"],
+  "codeowners": ["@dhrodao"],
   "config_flow": true,
   "dependencies": ["frontend", "http"],
-  "documentation": "https://github.com/a-mavrides/roomba_v4",
+  "documentation": "https://github.com/dhrodao/roomba_v4",
   "integration_type": "device",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/a-mavrides/roomba_v4/issues",
+  "issue_tracker": "https://github.com/dhrodao/roomba_v4/issues",
   "loggers": [
     "custom_components.roomba_v4"
   ],
